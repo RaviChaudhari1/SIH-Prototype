@@ -1,0 +1,51 @@
+id,name,skills,location
+C1,Mitali Bansal,"Android Development, JavaScript, SQL",Delhi
+C2,Ritika Roy,"Docker, Kotlin, Kubernetes",Jaipur
+C3,Deepak Iyer,"NLP, UI/UX Design, Docker",Delhi
+C4,Arpita Malhotra,"Networking, Problem Solving, Python",Ahmedabad
+C5,Mitali Pathak,"UI/UX Design, AWS, Figma",Delhi
+C6,Simran Malhotra,"DSA, Linux, Security Tools",Noida
+C7,Ishita Bhatt,"AWS, Excel, Cloud Computing",Mumbai
+C8,Nikhil Malhotra,"NLP, Cloud Computing, Prototyping",Jaipur
+C9,Raj Bhatt,"JavaScript, SQL, Java",Ahmedabad
+C10,Manish Verma,"Python, Firebase, AWS",Chennai
+C11,Siddharth Sidhu,"Adobe XD, Security Tools, Spring Boot",Mumbai
+C12,Aditi Pillai,"Machine Learning, Kotlin, JavaScript",Hyderabad
+C13,Parth Rawat,"MySQL, Spring Boot, Adobe XD",Kolkata
+C14,Sanya Menon,"Java, SQL, JavaScript",Hyderabad
+C15,Dev Khanna,"Problem Solving, NLP, Firebase",Ahmedabad
+C16,Bhavana Kumar,"NLP, Security Tools, Spring Boot",Ahmedabad
+C17,Karan Tripathi,"Linux, Firebase, NLP",Pune
+C18,Tanvi Tripathi,"Problem Solving, AWS, Deep Learning",Delhi
+C19,Mitali Pathak,"Machine Learning, Java, Python",Ahmedabad
+C20,Mitali Pandey,"Node.js, Adobe XD, Security Tools",Chennai
+C21,Megha Patel,"Kubernetes, Node.js, SQL",Kolkata
+C22,Shreya Joshi,"Spring Boot, Linux, NLP",Chennai
+C23,Pooja Dutta,"Problem Solving, Networking, React",Pune
+C24,Ankit Sharma,"AWS, C++, Prototyping",Hyderabad
+C25,Siddharth Kapoor,"Figma, UI/UX Design, Kubernetes",Bangalore
+C26,Ananya Singh,"SQL, Docker, Prototyping",Ahmedabad
+C27,Utkarsh Gupta,"Linux, Networking, Adobe XD",Ahmedabad
+C28,Sameer Banerjee,"Firebase, C++, Machine Learning",Pune
+C29,Simran Das,"C++, UI/UX Design, Machine Learning",Hyderabad
+C30,Megha Pillai,"Power BI, Cloud Computing, SQL",Hyderabad
+C31,Mitali Bansal,"Networking, C++, Docker",Bangalore
+C32,Ritika Chopra,"Node.js, Deep Learning, Linux",Pune
+C33,Rina Rana,"Android Development, Adobe XD, Python",Jaipur
+C34,Siddharth Patel,"AWS, Java, Machine Learning",Kolkata
+C35,Rekha Ghosh,"Figma, Python, MySQL",Hyderabad
+C36,Varun Agarwal,"C++, Spring Boot, Networking",Chennai
+C37,Pooja Dubey,"Kubernetes, Python, Figma",Kolkata
+C38,Priya Sinha,"Cloud Computing, Java, Android Development",Jaipur
+C39,Manish Verma,"Kubernetes, Kotlin, Java",Noida
+C40,Kriti Verma,"React, Cloud Computing, Excel",Jaipur
+C41,Ishita Naik,"Power BI, Java, DSA",Hyderabad
+C42,Bhavana Tripathi,"Networking, AWS, Prototyping",Noida
+C43,Ankit Iyer,"JavaScript, Python, NLP",Noida
+C44,Ramesh Sandhu,"DSA, JavaScript, Problem Solving",Jaipur
+C45,Rina Rana,"JavaScript, Python, SQL",Ahmedabad
+C46,Harsh Thakur,"Adobe XD, React, MySQL",Mumbai
+C47,Parth Khanna,"C++, Problem Solving, Kotlin",Chennai
+C48,Sanya Gupta,"React, C++, Adobe XD",Bangalore
+C49,Sneha Bhatt,"Docker, Figma, Problem Solving",Mumbai
+C50,Harsh Mishra,"Linux, Problem Solving, Figma",Pune

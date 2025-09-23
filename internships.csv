@@ -1,0 +1,16 @@
+id,company,role,requirements,location
+I1,Wipro,Data Analyst Intern,"Problem Solving, AWS, SQL",Noida
+I2,Wipro,Java Developer Intern,"Excel, AWS, Machine Learning",Pune
+I3,HCL,Web Developer Intern,"Adobe XD, NLP, Figma",Mumbai
+I4,Infosys,AI Research Intern,"Security Tools, Power BI, AWS",Mumbai
+I5,HCL,AI Research Intern,"Power BI, Android Development, Python",Noida
+I6,Adobe,Data Analyst Intern,"Android Development, Security Tools, Kotlin",Chennai
+I7,Wipro,Java Developer Intern,"DSA, C++, Prototyping",Noida
+I8,Capgemini,Mobile App Intern,"Android Development, Docker, Kubernetes",Chennai
+I9,Capgemini,Machine Learning Intern,"Deep Learning, Excel, Linux",Bangalore
+I10,HCL,AI Research Intern,"Problem Solving, Java, UI/UX Design",Bangalore
+I11,Accenture,Web Developer Intern,"SQL, AWS, Kubernetes",Jaipur
+I12,TCS,Cybersecurity Intern,"SQL, MySQL, Power BI",Mumbai
+I13,Deloitte,Software Engineer Intern,"Firebase, DSA, Node.js",Kolkata
+I14,Infosys,Web Developer Intern,"Power BI, Spring Boot, C++",Kolkata
+I15,Wipro,Data Analyst Intern,"React, NLP, AWS",Bangalore
